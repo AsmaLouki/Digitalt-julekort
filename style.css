@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Consolas, "Andale Mono", "Lucida Console", "Lucida Sans Typewriter", Monaco, "Courier New", "monospace";
+}
+
+/* Himmel */
+.himmel {
+    background-color: darkblue;
+    height: 80vh;
+    animation-name: himmel;
+    animation-duration: 30s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-delay: 0s;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+}
+
+@keyframes himmel {
+    0% {
+        background: darkblue;
+    }
+
+    33% {
+        background: blue;
+    }
+
+    66% {
+        background: blue;
+    }
+
+    100% {
+        background: darkblue;
+    }
+}
+
+/* Jord */
+.jord {
+    background-color: darkgreen;
+    height: 20vh;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    animation-name: jord;
+    animation-duration: 30s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-delay: 0s;
+    animation-direction: normal;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+}
+
+@keyframes jord {
+    0% {
+        background: darkgreen;
+    }
+
+    33% {
+        background: green;
+    }
+
+    66% {
+        background: green;
+    }
+
+    100% {
+        background: white;
+    }
+}
+
+/* Snefnug */
+.snefnug {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    top: -10px;
+    left: 50vw;
+    animation-name: snefnug;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: 10;
+    animation-direction: normal;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+}
+
+.snefnug:nth-of-type(4) {
+    left: 5vw;
+    animation-delay: 0s;
+}
+
+.snefnug:nth-of-type(5) {
+    left: 10vw;
+    animation-delay: 5s;
+}
+
+.snefnug:nth-of-type(6) {
+    left: 7vw;
+    animation-delay: 1.5s;
+}
+
+.snefnug:nth-of-type(7) {
+    left: 20vw;
+    animation-delay: 2.5s;
+}
+
+.snefnug:nth-of-type(8) {
+    left: 27vw;
+    animation-delay: 6s;
+}
+
+.snefnug:nth-of-type(9) {
+    left: 50vw;
+    animation-delay: 2s;
+}
+
+.snefnug:nth-of-type(10) {
+    left: 65vw;
+    animation-delay: 7s;
+}
+
+.snefnug:nth-of-type(11) {
+    left: 6vw;
+    animation-delay: 1.8s;
+}
+
+.snefnug:nth-of-type(12) {
+    left: 14vw;
+    animation-delay: 4s;
+}
+
+.snefnug:nth-of-type(13) {
+    left: 85vw;
+    animation-delay: 4.5s;
+}
+
+@keyframes snefnug {
+    0% {
+        top: -10px;
+    }
+
+    33% {
+        top: 30vh;
+    }
+
+    66% {
+        top: 60vh;
+    }
+
+    100% {
+        top: 90vh;
+    }
+}
+
+/* Sol */
+.sol {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    position: absolute;
+    left: 60vw;
+    animation-name: sol;
+    animation-duration: 30s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-delay: 0s;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+}
+
+@keyframes sol {
+    0% {
+        bottom: 0;
+        background: #d14f17;
+    }
+
+    33% {
+        bottom: 70vh;
+        background: #ffd630;
+    }
+
+    66% {
+        bottom: 70vh;
+        background: #ffd630;
+    }
+
+    100% {
+        bottom: 0;
+        background: #d14f17;
+    }
+}
+
+/*Tekst*/
+
+.tekst {
+    font-size: 5vw;
+    opacity: 0;
+    color: white;
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: tekst;
+    animation-duration: 20s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-delay: 30s;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+}
+
+@keyframes tekst {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
